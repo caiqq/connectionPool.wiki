@@ -1,1 +1,4 @@
-Welcome to the connectionPool wiki!
+
+#java database connection pooling(mysql) 
+
+### resource.property save the settings of connection.
