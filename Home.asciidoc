@@ -1,4 +1,4 @@
 
-#java database connection pooling(mysql) 
+# java database connection pooling(mysql) 
 
 ### resource.property save the settings of connection.
